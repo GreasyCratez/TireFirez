@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "tire-firez",
+  "kind": "effect",
+  "style": "pitch-vocal",
+  "family": "Mod",
+  "tags": ["pitch-shifter", "distortion", "circuit-bent", "pedal-style"],
+  "clap": ["audio-effect", "pitch-shifter", "stereo"],
+  "vst3": "Fx|Pitch Shift"
+}

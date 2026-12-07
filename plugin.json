@@ -1,0 +1,46 @@
+{
+  "name": "Tire Firez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.3.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "TrFr",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "TIREFIREZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Shift"
+    },
+    {
+      "parameter": 2,
+      "label": "Night"
+    },
+    {
+      "parameter": 5,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 3,
+      "label": "Smolder"
+    },
+    {
+      "parameter": 4,
+      "label": "Stink"
+    },
+    {
+      "parameter": 0,
+      "label": "Level"
+    }
+  ],
+  "file32": "VST/tire-firez-arm32.so",
+  "file64": "VST/tire-firez-arm64.so",
+  "description": "A delay-line pitch shifter gone wrong, inspired by Freakshow Industries' Dumpster Fire: Shift, Nightmare (clean, swarm, glitch, sub rumble), Smolder feedback, Stink lo-fi, Mix, plus a circuit-bent BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
