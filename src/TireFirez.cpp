@@ -8,6 +8,7 @@
 // Inspired by Freakshow Industries' Dumpster Fire (an original design: nothing is copied).
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "tire_engine.h"
 #include "tire_params.h"
 
@@ -129,7 +130,7 @@ private:
         i.name = "Tire Firez";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('T', 'r', 'F', 'r');   // == "uid" in plugin.json
-        i.version = 1000;
+        i.version = 3020;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
@@ -144,4 +145,4 @@ private:
     std::atomic<bool> resetPending_{ true };
 };
 
-MPC_PLUGIN_ENTRY(TireFirez)
+GC_PLUGIN_ENTRY(TireFirez)
