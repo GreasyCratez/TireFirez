@@ -29,3 +29,13 @@ literature; no code copied.
 
 shortName TIREFIREZ; knobs Shift (1), Nightmare (2, label "Night": the validator wants 8 characters or fewer), Mix (5);
 shift knobs Smolder (3), Stink (4), Level (0). Permanent once released, like the parameter order.
+
+## Skin files (0.4.0)
+
+| File | Contents |
+|---|---|
+| `tools/make_skin.py`, `face_geom.py`, `face_paint.py`, `render_pedal.py`, `tools/chassis/` | The 3D PEDAL skin: geometry, print, Blender bake, checked-in plate and anchors; the live parts and the control deck. |
+| `tools/fs_bent.py`, `fs_lab.py`, `fs_art.py` | The BENT page (the mod bay) and the Q-Link map; the shared Freakshow kit. |
+| `tools/led_glow.py`, `gc_mark.py`, `brand/` | Status-LED glow pass; the Greasy.wtf mark. |
+
+Q-Links.json is byte-identical to 0.3.2 (checked with cmp). The old skin script is `tools/legacy/make_skin_0.3.2.py`.
