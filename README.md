@@ -59,9 +59,9 @@ while it is Off, every bend is ignored and the sound is bit-identical to the sto
 | Stick | a cold joint on the RAM write line | the buffer freezes at random; the taps scan stale audio |
 | Rail | the regulator trimmer: 15V / 9V / Starve | less headroom; Starve adds 10-bit starved converters |
 
-## Skin (3D pedal: PEDAL page 0.4.0, BENT page 0.3.0)
+## Skin (3D pedal: PEDAL page 0.4.1, BENT page 0.3.0)
 
-The PEDAL page (0.4.0) is a 3D object, the same route as Weepz, Junkz and Howlz: a charcoal enamel stompbox under a
+The PEDAL page (0.4.1) is a 3D object lying on a butcher-block desk, the same route as Weepz, Junkz and Howlz: a charcoal enamel stompbox under a
 cream and orange screen print, path-traced from our own Blender model. Eight tall knobs (orange caps on Shift, Nightmare
 and Smolder, cream on Mix, Stink, Tone, Step and Level), a printed GC-37 tag, a picture window with the burning tyre
 (flames, smoke, embers), a lamp and the ENGAGE footswitch, with the Greasy.wtf mark above the TIRE FIREZ wordmark. The
@@ -206,6 +206,7 @@ MIT, Copyright (c) 2026 GreasyCratez ([LICENSE](LICENSE)).
 
 ## Changes
 
+* **0.4.1** (2027-01-01): the PEDAL page lies on a butcher-block desk with wood showing round the deck (skin only; sound, parameters and Q-Links unchanged).
 * **0.4.0** (2026-12-14): the PEDAL page is redrawn as a 3D stompbox with a control deck (skin only; sound, parameters and Q-Links unchanged).
 * **0.3.2** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.3.1** (2026-12-06): Level-matched: switching it on no longer jumps in volume against the dry signal (Tyre Rumble Level -6 dB).
